@@ -1,0 +1,8 @@
+# Python package requirements for FMCP_exp_cgmm
+numpy>=1.21
+pandas>=1.3
+scipy
+scikit-learn
+matplotlib
+jupyter
+drforest
